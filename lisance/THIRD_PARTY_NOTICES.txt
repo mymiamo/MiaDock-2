@@ -1,0 +1,140 @@
+MIADOCK 2 — THIRD-PARTY NOTICES / ÜÇÜNCÜ TARAF BİLDİRİMLERİ
+MiaDock 2 | Version 1.4 | Effective: 29 December 2026
+Copyright © 2026 Eray Durupınar (mymiamo.net)
+https://mymiamo.net/miadock-2 | info@mymiamo.net
+
+MiaDock 2 uses third-party software, platform interfaces and data under their respective terms. These components remain subject to their original licenses. The distribution includes applicable original notices in dist-native/Frontend-LICENSES.txt, dist-native/Rust-LICENSES.txt and the accompanying native runtime license files. The exact build inventory is derived from the locked dependencies. The MiaDock EULA does not restrict third-party license rights.
+MiaDock 2 üçüncü taraf yazılımlarını, platform arayüzlerini ve verilerini kendi koşulları kapsamında kullanır. Bu bileşenlerin özgün lisansları geçerlidir. Dağıtımdaki lisans metinleri dist-native/Frontend-LICENSES.txt, dist-native/Rust-LICENSES.txt ve ilgili yerel çalışma zamanı lisans dosyalarında yer alır. Kesin derleme envanteri kilitli bağımlılıklardan türetilir. MiaDock EULA üçüncü taraf lisans haklarını kısıtlamaz.
+
+Component | License | Upstream
+Tauri 2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri
+React / React DOM / scheduler | MIT | https://github.com/facebook/react
+Lucide React | ISC and accompanying upstream notices | https://github.com/lucide-icons/lucide
+Ionicons | MIT | https://github.com/ionic-team/ionicons
+@xmldom/xmldom | MIT | https://github.com/xmldom/xmldom
+whisper.cpp 1.8.5 / ggml | MIT; separate model terms apply | https://github.com/ggml-org/whisper.cpp
+Spleeter | MIT (Deezer code and pre-trained models / Deezer kodu ve önceden eğitilmiş modeller) | https://github.com/deezer/spleeter
+ONNX Runtime 1.32.0 | MIT and accompanying notices | https://github.com/microsoft/onnxruntime
+BatteryHub | MIT | See dist-native/BatteryHub-LICENSE.txt
+SQLite (via rusqlite / libsqlite3-sys) | public domain SQLite; bindings under MIT | https://www.sqlite.org/copyright.html
+Microsoft Edge WebView2 | Microsoft platform/runtime terms; system-provided runtime | https://developer.microsoft.com/microsoft-edge/webview2/
+Microsoft Visual C++ CRT/OpenMP redistributable | Microsoft redistributable terms | https://visualstudio.microsoft.com/license-terms/
+RustFFT | MIT OR Apache-2.0 | https://github.com/ejmahler/RustFFT
+windows-rs | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+ort | MIT OR Apache-2.0 | https://github.com/pykeio/ort
+libloading | ISC | https://github.com/nagisa/rust_libloading
+SHA-2 (RustCrypto) | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes
+sherpa-onnx Spleeter model conversion | Apache-2.0 (conversion tools / dönüştürme araçları) | https://github.com/k2-fsa/sherpa-onnx/releases/tag/source-separation-models
+
+Spleeter 2 stems — Copyright (c) 2019-present, Deezer SA. Hennequin et al. (2020), JOSS 5(50), 2154, p. 3: https://joss.theoj.org/papers/10.21105/joss.02154.pdf
+Model source / Model kaynağı: https://k2-fsa.github.io/sherpa/onnx/source-separation/models.html
+MiaDock uses the sherpa-onnx FP16 conversion of the Spleeter vocal and accompaniment models. The local adaptation sets a 64-frame input and normalizes graph ordering without retraining. The Apache license refers to the conversion tools. The model license does not grant rights in the audio processed or its separated tracks.
+MiaDock, Spleeter vokal ve eşlik modellerinin sherpa-onnx FP16 dönüşümünü kullanır. Model yeniden eğitilmeden giriş boyutu 64 kareye ayarlanır ve işlem sırası düzenlenir. Apache lisansı dönüştürme araçlarına aittir. Model lisansı, işlenen ses ve ayrıştırılan kayıtlar üzerinde hak vermez.
+License files / Lisans dosyaları: dist-native/Spleeter-LICENSE.txt, dist-native/sherpa-onnx-LICENSE.txt.
+
+Windows GSMTC, WASAPI and other Windows APIs are platform interfaces; applicable Windows/SDK terms must be respected. Development and test tools need inclusion in customer notices only to the extent required by their licenses and actual distribution.
+Windows GSMTC, WASAPI ve diğer Windows API'leri platform arayüzleridir; ilgili Windows/SDK koşulları geçerlidir. Geliştirme ve test araçlarının müşteri bildirimlerine dahil edilmesi gerçek dağıtım ve lisans yükümlülüklerine bağlıdır.
+
+External content providers / Harici içerik sağlayıcıları:
+LRCLIB — https://lrclib.net/ — https://github.com/tranxuanthang/lrclib — server code / sunucu kodu: MIT. API: https://lrclib.net/developers/terms — https://lrclib.net/terms
+LRCMux — https://lrcmux.dev/ — https://github.com/f1nniboy/lrcmux — server code / sunucu kodu: MIT. API: https://lrcmux.dev/docs
+These sites are queried as services. Their server software is not bundled. MIT does not license lyrics. / Bu sitelerden hizmet alınır. Sunucu yazılımları pakete dahil değildir. MIT lisansı şarkı sözlerini kapsamaz.
+lrc.red — https://lrc.red/api — No public repository or software license verified. / Herkese açık depo veya yazılım lisansı doğrulanamadı. — its API terms require visible credit and a link wherever its data is shown. / API şartları verinin gösterildiği yerde görünür atıf ve bağlantı gerektirir.
+MET Norway Locationforecast — https://api.met.no/weatherapi/locationforecast/2.0/documentation — weather data / hava durumu verileri: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Credit: MET Norway (Norwegian Meteorological Institute). Wind-speed units and symbols are adapted / rüzgâr birimleri ve semboller uyarlanmıştır. Service terms / hizmet koşulları: https://api.met.no/doc/TermsOfService .
+GeoNames cities15000 — https://www.geonames.org/ — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Local city dataset derived from the 13 December 2026 download, sorted by population; fields selected and coordinates rounded. / 13 Aralık 2026 indirmesinden türetilen yerel şehir kümesi nüfusa göre sıralandı, alanlar seçildi ve koordinatlar yuvarlandı.
+Browser shortcuts / Tarayıcı kısayolları: Google Translate (https://translate.google.com/), ChatGPT (https://chatgpt.com/), Claude (https://claude.ai/).
+Optional MiaLyrics cloud analysis / İsteğe bağlı MiaLyrics bulut analizi: Groq, Cloudflare Workers AI, Gemini where supported / desteklendiğinde Gemini, user-defined HTTPS endpoint / kullanıcı tanımlı HTTPS adresi. Each service's own terms apply / her hizmetin kendi şartları geçerlidir.
+
+MPL-2.0 components / bileşenleri: corresponding unmodified crate source is identified by exact name and version in the Rust license bundle and obtainable through the listed original crate source links. The license covers those files, not independently written MiaDock components. / İlgili değiştirilmemiş kaynak kod, Rust lisans paketinde tam paket adı ve sürümüyle belirtilir ve listelenen özgün crate kaynak bağlantılarından edinilebilir. Lisans bağımsız yazılmış MiaDock bileşenlerine değil, ilgili dosyalara uygulanır.
+
+Free API access, an open-source server license or a model download link does not establish rights to use third-party lyrics, music, artwork or model weights commercially. Obtain appropriate permissions independently. No third-party endorsement is implied.
+Ücretsiz API erişimi, açık kaynak sunucu lisansı veya model indirme bağlantısı üçüncü taraf şarkı sözlerinin, müziğin, görsellerin veya model ağırlıklarının ticari kullanım hakkını tek başına sağlamaz. Gerekli izinleri ayrıca doğrulayın. Üçüncü taraf onayı iddia edilmez.
+
+TWGL.js 7.0.5 | MIT | https://github.com/greggman/twgl.js
+Copyright 2019 Gregg Tavares
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+liquidGL v3.0.0 (adapted WebGL backend) — https://github.com/naughtyduk/liquidGL
+MIT License
+
+Copyright (c) NaughtyDuk
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Exclusion of Assets
+
+The MIT License above applies only to the source code of this project (the
+contents of the `scripts/` and `package/` directories). It does NOT apply to
+the contents of the `assets/` directory (including but not limited to the
+audio files under `assets/audio/` and `assets/fonts/`), which are provided
+for demonstration purposes only and may not be copied, redistributed, or
+reused outside of this repository without separate permission from their
+respective rights holders.
+
+---
+
+Support Open Source
+
+If this project has been useful to you, please consider supporting its
+continued open-source development at https://liquidgl.naughtyduk.com
+
+
+MiaSearch · Yerel QR kodu üretimi / Local QR generation
+uqr 0.1.3 · https://github.com/unjs/uqr
+MIT License
+
+Copyright (c) Project Nayuki
+Copyright (c) 2023 Anthony Fu <https://github.com/antfu>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
