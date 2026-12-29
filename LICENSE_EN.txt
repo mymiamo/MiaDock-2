@@ -1,5 +1,5 @@
 MIADOCK PROPRIETARY SOFTWARE LICENSE
-MiaDock 2 | Version 1.0 | Effective: 25 November 2026
+MiaDock 2 | Version 1.2 | Effective: 28 December 2026
 Copyright © 2026 Eray Durupınar (mymiamo.net)
 https://mymiamo.net/miadock-2 | info@mymiamo.net
 
@@ -12,3 +12,5 @@ Unauthorized copying (except copies necessary for lawful use), modification, reb
 Third-party components, models, content and artwork remain subject to their respective rights holders' licenses. Nothing here restricts rights granted under those licenses. See EULA_EN.txt for the full license terms, TRADEMARK_NOTICE_EN.txt for brand use and THIRD_PARTY_NOTICES.txt for third-party notices.
 
 Mandatory law is reserved. In case of conflict, the EULA and applicable third-party licenses govern within their respective scope; the Turkish text prevails to the extent legally permitted.
+
+MiaDock 2 version 4.0.0 is licensed through a one-time Microsoft Store purchase. Updates covered by the same product license carry no additional license fee. Optional external service charges and content rights are outside this license. See Settings → About → Third-party software and licenses for component licenses.
