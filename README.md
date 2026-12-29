@@ -1,6 +1,6 @@
 <!-- MiaDock 2 · Official public repository -->
 <div align="center">
-  <a href="https://mymiamo.net/miadock-2">
+  <a href="https://mymiamo.net/miadock2">
     <img src="./logo.png" alt="MiaDock 2 logo" width="120" />
   </a>
 
